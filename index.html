@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tavnit</title>
+<meta name="description" content="Tavnit bouwt software op maat voor kleine bedrijven.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2316202A'/%3E%3Cpath d='M8 8h16v4h-6v13h-4V12H8z' fill='%23F4F6F8'/%3E%3C/svg%3E">
+<style>
+  /* Een pagina zonder scripts, cookies of bestanden van buiten. Alleen lettertypen die al op het apparaat staan. */
+  :root {
+    --papier: #f4f6f8;
+    --inkt: #16202a;
+    --grijs: #4a5866;
+    --spar: #2e5e4e;
+    --kop: Bahnschrift, "DIN Alternate", "Franklin Gothic Medium", "Nimbus Sans Narrow", sans-serif-condensed, sans-serif;
+    --tekst: Charter, "Bitstream Charter", "Sitka Text", Cambria, serif;
+    --rand: clamp(1.5rem, 8vw, 6rem);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --papier: #12181f;
+      --inkt: #e6ebf0;
+      --grijs: #a3b0bd;
+      --spar: #8cc5ae;
+    }
+  }
+  *, *::before, *::after { box-sizing: border-box; }
+  html { background: var(--papier); color: var(--inkt); }
+  body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    font-family: var(--tekst);
+    font-size: 1.125rem;
+    line-height: 1.65;
+  }
+  main {
+    flex: 1;
+    max-width: 44rem;
+    padding: clamp(3rem, 14vh, 9rem) var(--rand) 3rem;
+  }
+  h1 {
+    margin: 0 0 1.75rem;
+    font-family: var(--kop);
+    font-weight: 600;
+    font-size: clamp(4.5rem, 19vw, 10rem);
+    line-height: 0.85;
+    letter-spacing: -0.035em;
+  }
+  .kern {
+    margin: 0 0 2.75rem;
+    max-width: 24ch;
+    font-size: clamp(1.375rem, 3.2vw, 1.75rem);
+    line-height: 1.35;
+    text-wrap: balance;
+  }
+  p { margin: 0 0 1.25rem; max-width: 60ch; }
+  h2 {
+    margin: 3.25rem 0 0.5rem;
+    font-family: var(--kop);
+    font-weight: 600;
+    font-size: 1.375rem;
+  }
+  a {
+    color: var(--spar);
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.2em;
+  }
+  a:hover { text-decoration-thickness: 2px; }
+  a:focus-visible {
+    outline: 2px solid var(--spar);
+    outline-offset: 3px;
+    border-radius: 2px;
+  }
+  footer {
+    padding: 0 var(--rand) 2.5rem;
+    color: var(--grijs);
+    font-size: 1rem;
+    line-height: 1.5;
+  }
+  footer p { margin: 0; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Tavnit</h1>
+  <p class="kern">Software op maat voor kleine bedrijven.</p>
+  <p>Tavnit bouwt de software waarmee je je dagelijkse werk regelt: boekingen, planning en de koppelingen met de systemen die je al gebruikt. Zo gaat er minder tijd naar handwerk.</p>
+  <p>Tavnit is een eenmanszaak.</p>
+  <h2>Contact</h2>
+  <p>Mail naar <a href="mailto:EMAILADRES">EMAILADRES</a>.</p>
+</main>
+<footer>
+  <p>KvK-nummer KVKNUMMER</p>
+  <p>&copy; 2026 Tavnit</p>
+</footer>
+</body>
+</html>
